@@ -1,0 +1,23 @@
+{
+  "source_path": "..",
+  "resolution": 1,
+  "white_background": false,
+  "sh_degree": 3,
+  "camera_model": "OPENCV",
+  "auto_saving": true,
+  "eval": false,
+  "iteration": 30000,
+  "seed": 0,
+  "upsample_iterations": 30000,
+  "densify_grad_threshold": 0.0002,
+  "densify_until_iter": 15000,
+  "opacity_reset_interval": 3000,
+  "densify_from_iter": 500,
+  "lambda_dssim": 0.2,
+  "lr_init": 0.01,
+  "lr_final": 0.001,
+  "lr_decay_rate": 0.1,
+  "lr_delay_mult": 0.1,
+  "warmup_iterations": 0,
+  "optimizer_type": "Adam"
+}

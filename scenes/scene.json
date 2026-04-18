@@ -1,0 +1,192 @@
+{
+  "frames": [
+    {
+      "file_path": "frames/frame_0001.jpg",
+      "camera_id": 0,
+      "image_id": 0
+    },
+    {
+      "file_path": "frames/frame_0002.jpg",
+      "camera_id": 0,
+      "image_id": 1
+    },
+    {
+      "file_path": "frames/frame_0003.jpg",
+      "camera_id": 0,
+      "image_id": 2
+    },
+    {
+      "file_path": "frames/frame_0004.jpg",
+      "camera_id": 0,
+      "image_id": 3
+    },
+    {
+      "file_path": "frames/frame_0005.jpg",
+      "camera_id": 0,
+      "image_id": 4
+    },
+    {
+      "file_path": "frames/frame_0006.jpg",
+      "camera_id": 0,
+      "image_id": 5
+    },
+    {
+      "file_path": "frames/frame_0007.jpg",
+      "camera_id": 0,
+      "image_id": 6
+    },
+    {
+      "file_path": "frames/frame_0008.jpg",
+      "camera_id": 0,
+      "image_id": 7
+    },
+    {
+      "file_path": "frames/frame_0009.jpg",
+      "camera_id": 0,
+      "image_id": 8
+    },
+    {
+      "file_path": "frames/frame_0010.jpg",
+      "camera_id": 0,
+      "image_id": 9
+    },
+    {
+      "file_path": "frames/frame_0011.jpg",
+      "camera_id": 0,
+      "image_id": 10
+    },
+    {
+      "file_path": "frames/frame_0012.jpg",
+      "camera_id": 0,
+      "image_id": 11
+    },
+    {
+      "file_path": "frames/frame_0013.jpg",
+      "camera_id": 0,
+      "image_id": 12
+    },
+    {
+      "file_path": "frames/frame_0014.jpg",
+      "camera_id": 0,
+      "image_id": 13
+    },
+    {
+      "file_path": "frames/frame_0015.jpg",
+      "camera_id": 0,
+      "image_id": 14
+    },
+    {
+      "file_path": "frames/frame_0016.jpg",
+      "camera_id": 0,
+      "image_id": 15
+    },
+    {
+      "file_path": "frames/frame_0017.jpg",
+      "camera_id": 0,
+      "image_id": 16
+    },
+    {
+      "file_path": "frames/frame_0018.jpg",
+      "camera_id": 0,
+      "image_id": 17
+    },
+    {
+      "file_path": "frames/frame_0019.jpg",
+      "camera_id": 0,
+      "image_id": 18
+    },
+    {
+      "file_path": "frames/frame_0020.jpg",
+      "camera_id": 0,
+      "image_id": 19
+    },
+    {
+      "file_path": "frames/frame_0021.jpg",
+      "camera_id": 0,
+      "image_id": 20
+    },
+    {
+      "file_path": "frames/frame_0022.jpg",
+      "camera_id": 0,
+      "image_id": 21
+    },
+    {
+      "file_path": "frames/frame_0023.jpg",
+      "camera_id": 0,
+      "image_id": 22
+    },
+    {
+      "file_path": "frames/frame_0024.jpg",
+      "camera_id": 0,
+      "image_id": 23
+    },
+    {
+      "file_path": "frames/frame_0025.jpg",
+      "camera_id": 0,
+      "image_id": 24
+    },
+    {
+      "file_path": "frames/frame_0026.jpg",
+      "camera_id": 0,
+      "image_id": 25
+    },
+    {
+      "file_path": "frames/frame_0027.jpg",
+      "camera_id": 0,
+      "image_id": 26
+    },
+    {
+      "file_path": "frames/frame_0028.jpg",
+      "camera_id": 0,
+      "image_id": 27
+    },
+    {
+      "file_path": "frames/frame_0029.jpg",
+      "camera_id": 0,
+      "image_id": 28
+    },
+    {
+      "file_path": "frames/frame_0030.jpg",
+      "camera_id": 0,
+      "image_id": 29
+    },
+    {
+      "file_path": "frames/frame_0031.jpg",
+      "camera_id": 0,
+      "image_id": 30
+    },
+    {
+      "file_path": "frames/frame_0032.jpg",
+      "camera_id": 0,
+      "image_id": 31
+    },
+    {
+      "file_path": "frames/frame_0033.jpg",
+      "camera_id": 0,
+      "image_id": 32
+    },
+    {
+      "file_path": "frames/frame_0034.jpg",
+      "camera_id": 0,
+      "image_id": 33
+    },
+    {
+      "file_path": "frames/frame_0035.jpg",
+      "camera_id": 0,
+      "image_id": 34
+    },
+    {
+      "file_path": "frames/frame_0036.jpg",
+      "camera_id": 0,
+      "image_id": 35
+    }
+  ],
+  "camera_model": "OPENCV",
+  "fl_x": 1728.0,
+  "fl_y": 3072.0,
+  "cx": 1080.0,
+  "cy": 1920.0,
+  "w": 2160,
+  "h": 3840,
+  "camera_distance": 2.0
+}
